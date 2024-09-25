@@ -4,7 +4,8 @@ O pd.read é utilizado para fazer a leitura da sua base, seja ela em csv, excel,
 ~~~
 pd.read
 ~~~
-Exemplo: “pd.read_csv(r”caminho”). O “r” antes do caminho é para uso do “raw string”, que ajuda a evitar problemas com barras invertidas “\” no caminho do arquivo.
+> [!NOTE]
+>Exemplo: “pd.read_csv(r”caminho”). O “r” antes do caminho é para uso do “raw string”, que ajuda a evitar problemas com barras invertidas “\” no caminho do arquivo.
 ~~~
 pd.read_csv(r”caminho”)
 ~~~
