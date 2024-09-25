@@ -7,9 +7,6 @@
 
 - Pandas: Pandas é uma biblioteca do Python utilizada para manipulação e análise de dados. É especialmente útil para trabalhar com grandes conjuntos de dados de forma eficiente e intuitiva.
 
-# Bibliotecas Utilizadas
-- [Pandas](https://pandas.pydata.org/docs/user_guide/index.html#user-guide) 
-
 # Descrição sobre cada file
 - ?
 - ?
