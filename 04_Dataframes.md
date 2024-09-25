@@ -1,11 +1,11 @@
-## - Definição de Dataframes
+## Definição de Dataframes
 
 Neste exemplo a baixo fazemos a leitura de um csv, com ele eu faço a definição do meu dataframe como “df” e encaminho meu csv para este dataframe para manipularmos ele, sempre que ocorrer alguma alteração que você queira definir para seu dataframe sendo em filtros, retirada de colunas, etc você transforma em seu dataframe, sendo assim sempre que chamar apenas seu "df" você vai estar chamando o csv que você definiu e com as alterações feitas.
 ~~~
 df = pd.read_csv(r”caminho”)
 ~~~
 
-## - Comandos para serem utilizados no DataFrame
+## Comandos para serem utilizados no DataFrame
 
 ### - Seleção de linhas Iniciais do Dataframe
 No comando “df.head()”, você faz a chamada das primeiras linhas do seu Dataframe, você pode estar inserindo um valor entre os parênteses para ele trazer o X de linhas que você quiser, caso não defina um valor ele vai trazer por padrão cinco linhas.
