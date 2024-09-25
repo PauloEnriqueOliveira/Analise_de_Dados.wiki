@@ -1,11 +1,11 @@
-## - Chamada da Biblioteca Pandas
+## Chamada da Biblioteca Pandas
 
 O "import" nada mais é do que a chamada da biblioteca, "pandas" é a biblioteca que estamos chamando ao nosso código, “as pd” serve como abreviação para a chamada do pandas
 ~~~
 import pandas as pd
 ~~~
 
-## - Leitura de arquivos
+## Leitura de arquivos
 
 O pd.read é utilizado para fazer a leitura da sua base, seja ela em csv, excel, parquet etc.
 ~~~
