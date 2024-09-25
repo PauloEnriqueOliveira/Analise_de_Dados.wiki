@@ -9,7 +9,7 @@ Exemplo: “pd.read_csv(r”caminho”). O “r” antes do caminho é para uso 
 pd.read_csv(r”caminho”)
 ~~~
 
-## - Filtros na Leitura de Excel/CSV
+## Filtros na Leitura de Excel/CSV
 
 ### - Separador por caractere
 sep: O “sep”, tem como função fazer a separação de colunas por um tipo de caractere específico, ex: sep=”,”.
